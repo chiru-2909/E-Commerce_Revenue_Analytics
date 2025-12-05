@@ -129,11 +129,3 @@ cd ecommerce-sql-analysis
 📌 **Enhance customer segmentation with clustering algorithms.**  
 📌 **Develop an interactive dashboard using Power BI or Tableau.**  
 
----
-
-## 👤 **Author**  
-🔹 **Lasya Priya Konduru**  
-📧 **konduru.lasya@gmail.com**  
-🔗 **LinkedIn: (https://www.linkedin.com/in/lasya-priya-k/)**  
-
-If you found this project useful, **⭐ Star this repository** and feel free to contribute! 🚀
